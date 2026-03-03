@@ -1,3 +1,5 @@
+
+<img width="1200" height="1600" alt="Detetive Maurício Barbosa" src="https://github.com/user-attachments/assets/8d620e2c-71f5-4504-8fca-4e3604a81974" />
 Detetive Particular: Experiência e Tecnologia em Investigações
 
 No cenário atual, a busca pela verdade exige mais do que apenas observação; exige técnica, ética e o domínio das ferramentas digitais. Se você procura por um Detetive desde 1997, sabe que o tempo de mercado é o maior selo de confiança que um profissional pode oferecer.
